@@ -1,0 +1,10 @@
+# Release artifacts — published via GitHub Releases, not committed
+/dist/
+
+# macOS
+.DS_Store
+# Private working notes (email drafts, platform correspondence)
+/.private/
+
+# Agensi listing kit (platform correspondence details — kept local only)
+/docs/agensi-listing.md
