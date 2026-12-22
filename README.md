@@ -1,12 +1,18 @@
+<p align="center">
+  <img src="logo.png" alt="Unity Perf Playbook" width="128">
+</p>
+
 # Unity Perf Playbook
 
 **Engine-agnostic Unity performance optimization Agent Skill** — mechanisms, interpretation rules, optimization patterns, and reference thresholds only. No project case studies, no commercial diagnostics dependency.
 
 Tool-agnostic: pairs with Unity Profiler, Frame Debugger, RenderDoc, Systrace/perfetto, Instruments, and GPU vendor frame-capture tools.
 
-Current version: **1.1.0** (see `VERSION`).
+**Agensi:** ICTBS [https://www.agensi.io/skills/unity-perf-playbook](https://www.agensi.io/skills/unity-perf-playbook)
 
-**Languages:** English (source) · 简体中文 · 日本語 · Español · Português (BR) · 한국어 — each locale is a full v1.1.0 translation under `skills/unity-perf-playbook/locales/`; see [`docs/i18n-plan.md`](docs/i18n-plan.md).
+Current version: **1.1.1** (see `VERSION`).
+
+**Languages:** English (source) · 简体中文 · 日本語 · Español · Português (BR) · 한국어 — each locale is a full v1.1.0 translation under `skills/unity-perf-playbook/locales/`.
 
 ## Structure
 
@@ -15,8 +21,6 @@ Current version: **1.1.0** (see `VERSION`).
 | `skills/unity-perf-playbook/SKILL.md` | Entry: core principles, triage decision tree, language routing, domain routing table, threshold discipline |
 | `skills/unity-perf-playbook/references/*.md` | 11 domain references (EN source) |
 | `skills/unity-perf-playbook/locales/<lang>/` | Per-language mirrors (`entry.md` + `references/`) |
-| `docs/i18n-plan.md` | Multilingualization plan (decisions, phases, QA) |
-| `docs/glossary.md` | Do-not-translate term list shared by all locales |
 
 Reference domains: rendering (CPU/GPU) · UI (UGUI/FairyGUI/NGUI) · memory · loading · scripts & GC (Mono/Lua) · Jobs/DOTS · animation · physics · profiling protocol · cache-miss & SIMD · thresholds (138 data rows).
 

@@ -1,12 +1,18 @@
+<p align="center">
+  <img src="logo.png" alt="Unity Perf Playbook" width="128">
+</p>
+
 # Unity Perf Playbook
 
 **通用 Unity 性能优化 Agent Skill**——只含机制、判读规则、优化模式与参考阈值，不绑定具体项目案例与商业诊断工具。
 
 工具无关：不依赖任何商业性能诊断服务，配套 Unity Profiler、Frame Debugger、RenderDoc、Systrace/perfetto、Instruments 与 GPU 厂商抓帧工具等通用工具链使用。
 
-当前版本：**1.1.0**（见 `VERSION`）。
+**Agensi 发布页：** ICTBS [https://www.agensi.io/skills/unity-perf-playbook](https://www.agensi.io/skills/unity-perf-playbook)
 
-**语言**：English（源）· 简体中文 —— 更多语言规划中（ja / es / pt-br / ko），见 [`docs/i18n-plan.md`](docs/i18n-plan.md)。英文版：[README](README.md)。
+当前版本：**1.1.1**（见 `VERSION`）。
+
+**语言**：English（源）· 简体中文 —— 更多语言规划中（ja / es / pt-br / ko）。英文版：[README](README.md)。
 
 ## 结构
 
@@ -15,8 +21,6 @@
 | `skills/unity-perf-playbook/SKILL.md` | 入口：核心原则、瓶颈判读决策树、语言路由、分域路由表、阈值纪律 |
 | `skills/unity-perf-playbook/references/*.md` | 11 个领域参考（EN 源） |
 | `skills/unity-perf-playbook/locales/<lang>/` | 各语言镜像（`entry.md` + `references/`） |
-| `docs/i18n-plan.md` | 多语言化计划（决策、阶段、QA） |
-| `docs/glossary.md` | 全 locale 共享的不翻译术语表 |
 | `references/rendering.md` | 渲染 CPU/GPU：合批与实例化取舍、GPU 架构与带宽、指标判读 |
 | `references/ui.md` | UGUI/FairyGUI/NGUI：重建机制、Canvas 划分、图集、ScrollRect |
 | `references/memory.md` | 内存指标口径、纹理内存与压缩格式、资源生命周期、对象池、资源审计 |

@@ -24,7 +24,7 @@ Match the user's language (or stated preference) to a locale folder and, when pr
 | 한국어 | `locales/ko/` |
 | English / no match | this file (default) |
 
-Locale invariants: identical file sets, section numbers, table row counts, and cross-references (`xxx.md §N`); only the prose language differs. Technical terms — API names, profiler markers, thresholds — stay English in every locale (see `docs/glossary.md` in the repo). If a locale's entry is marked older than the current `VERSION`, its content may lag the source; note this in the report when it matters.
+Locale invariants: identical file sets, section numbers, table row counts, and cross-references (`xxx.md §N`); only the prose language differs. Technical terms — API names, profiler markers, thresholds — stay English in every locale. If a locale's entry is marked older than the current `VERSION`, its content may lag the source; note this in the report when it matters.
 
 ## Core Principles
 

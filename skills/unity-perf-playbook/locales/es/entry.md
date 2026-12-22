@@ -27,7 +27,7 @@ Cruza el idioma del usuario (o la preferencia declarada) con la carpeta de local
 
 > **Nota de estado**: este locale está completo — entry + 11 references traducidos del source EN v1.1.0.
 
-Invariants del locale: mismo conjunto de archivos, mismos números de sección, mismo conteo de filas de tablas y mismas referencias cruzadas (`xxx.md §N`); solo cambia el idioma del cuerpo. Los términos técnicos — nombres de API, marcadores del profiler, umbrales — permanecen en inglés en todos los locales (ver `docs/glossary.md` en el repo). Si la entrada de un locale apunta a una versión anterior al `VERSION` vigente, su contenido puede ir retrasada respecto al source; anótalo en el reporte cuando importa.
+Invariants del locale: mismo conjunto de archivos, mismos números de sección, mismo conteo de filas de tablas y mismas referencias cruzadas (`xxx.md §N`); solo cambia el idioma del cuerpo. Los términos técnicos — nombres de API, marcadores del profiler, umbrales — permanecen en inglés en todos los locales. Si la entrada de un locale apunta a una versión anterior al `VERSION` vigente, su contenido puede ir retrasada respecto al source; anótalo en el reporte cuando importa.
 
 ## Principios centrales
 

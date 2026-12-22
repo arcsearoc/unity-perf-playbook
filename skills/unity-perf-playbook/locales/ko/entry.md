@@ -27,7 +27,7 @@ description: 범용 Unity 성능 최적화 플레이북——특정 상용 진�
 
 > **상태 노트**: 이 locale은 완성 — entry + references 11개 모두 EN source v1.1.0에서 번역.
 
-Locale 불변 조건: 파일 집합·절 번호·표 행수·상호 참조 (`xxx.md §N`)가 동일하고 본문 언어만 다르다. 기술 용어——API 이름, profiler marker, threshold——는 전 locale에서 영어 그대로 유지 (저장소 `docs/glossary.md` 참조). Locale entry가 현재 `VERSION`보다 이전 버전을 가리키면 내용이 source보다 뒤처질 수 있으므로, 중요하면 리포트에 주석.
+Locale 불변 조건: 파일 집합·절 번호·표 행수·상호 참조 (`xxx.md §N`)가 동일하고 본문 언어만 다르다. 기술 용어——API 이름, profiler marker, threshold——는 전 locale에서 영어 그대로 유지. Locale entry가 현재 `VERSION`보다 이전 버전을 가리키면 내용이 source보다 뒤처질 수 있으므로, 중요하면 리포트에 주석.
 
 ## 핵심 원칙
 
