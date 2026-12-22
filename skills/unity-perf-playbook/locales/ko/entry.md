@@ -5,7 +5,7 @@ description: 범용 Unity 성능 최적화 플레이북——특정 상용 진�
 
 # Unity 성능 최적화 범용 플레이북
 
-> **Locale: 한국어** · translated from `unity-perf-playbook` **v1.1.0** (EN source).
+> **Locale: 한국어** · translated from `unity-perf-playbook` **v1.1.1** (EN source).
 > 이 파일은 언어 entry로, 루트 `SKILL.md`의 Language Routing 절에서 라우팅된다. 내용·`references/`는 미러 구성으로, 절 번호·파일명·표 행수는 EN source와 일치하고 본문 언어만 다르다.
 
 ## Overview
@@ -25,7 +25,7 @@ description: 범용 Unity 성능 최적화 플레이북——특정 상용 진�
 | Português (Brasil) | `locales/pt-BR/` |
 | 한국어 | `locales/ko/` (본 entry) |
 
-> **상태 노트**: 이 locale은 완성 — entry + references 11개 모두 EN source v1.1.0에서 번역.
+> **상태 노트**: 이 locale은 완성 — entry + references 11개 모두 EN source v1.1.1에서 번역.
 
 Locale 불변 조건: 파일 집합·절 번호·표 행수·상호 참조 (`xxx.md §N`)가 동일하고 본문 언어만 다르다. 기술 용어——API 이름, profiler marker, threshold——는 전 locale에서 영어 그대로 유지. Locale entry가 현재 `VERSION`보다 이전 버전을 가리키면 내용이 source보다 뒤처질 수 있으므로, 중요하면 리포트에 주석.
 

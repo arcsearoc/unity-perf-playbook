@@ -5,7 +5,7 @@ description: 汎用 Unity 性能最適化プレイブック——特定の商用
 
 # Unity 性能最適化汎用プレイブック
 
-> **ロケール：日本語** · translated from `unity-perf-playbook` **v1.1.0** (EN source)。
+> **ロケール：日本語** · translated from `unity-perf-playbook` **v1.1.1** (EN source)。
 > 本ファイルは言語エントリで、ルート `SKILL.md` の Language Routing 節からルーティングされる。内容・`references/` はミラー構成で、節番号・ファイル名・表の行数は EN source と一致し、本文の言語のみが異なる。
 
 ## Overview

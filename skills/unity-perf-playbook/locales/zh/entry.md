@@ -5,7 +5,7 @@ description: 通用 Unity 性能优化手册——不依赖任何特定商业诊
 
 # Unity 性能优化通用手册
 
-> **Locale：简体中文** · translated from `unity-perf-playbook` **v1.0.0**，content verified in sync with **v1.1.0** EN source。
+> **Locale：简体中文** · translated from `unity-perf-playbook` **v1.0.0**，content verified in sync with **v1.1.1** EN source。
 > 本文件为语言入口，由根 `SKILL.md` 的 Language Routing 节路由进入；内容与 `references/` 同目录镜像，节号、文件名、表格行数与 EN 源一致，仅正文语言不同。
 
 ## Overview

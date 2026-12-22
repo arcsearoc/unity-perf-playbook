@@ -15,11 +15,11 @@ English (root, default) plus localized mirrors under `locales/`:
 | Locale | Status | Source version |
 |---|---|---|
 | English | source | — |
-| 简体中文 `locales/zh/` | available | v1.0.0 (verified in sync with v1.1.0) |
-| 日本語 `locales/ja/` | available | v1.1.0 |
-| Español `locales/es/` | available | v1.1.0 |
-| Português (BR) `locales/pt-BR/` | available | v1.1.0 |
-| 한국어 `locales/ko/` | available | v1.1.0 |
+| 简体中文 `locales/zh/` | available | v1.0.0 (verified in sync with v1.1.1) |
+| 日本語 `locales/ja/` | available | v1.1.1 |
+| Español `locales/es/` | available | v1.1.1 |
+| Português (BR) `locales/pt-BR/` | available | v1.1.1 |
+| 한국어 `locales/ko/` | available | v1.1.1 |
 
 Language routing lives in the root `SKILL.md`. Locale mirrors keep identical file sets, section numbers, and table row counts; technical terms stay English in every locale.
 

@@ -5,7 +5,7 @@ description: Playbook generalista de optimización de rendimiento Unity — sin 
 
 # Playbook generalista de optimización de rendimiento Unity
 
-> **Locale: Español** · translated from `unity-perf-playbook` **v1.1.0** (EN source).
+> **Locale: Español** · translated from `unity-perf-playbook` **v1.1.1** (EN source).
 > Este archivo es la entrada de idioma; se enruta desde la sección Language Routing del `SKILL.md` raíz. El contenido y `references/` son un espejo: los números de sección, los nombres de archivo y el conteo de filas de tablas coinciden con el source EN; solo cambia el idioma del cuerpo.
 
 ## Resumen
@@ -25,7 +25,7 @@ Cruza el idioma del usuario (o la preferencia declarada) con la carpeta de local
 | Português (Brasil) | `locales/pt-BR/` |
 | 한국어 | `locales/ko/` |
 
-> **Nota de estado**: este locale está completo — entry + 11 references traducidos del source EN v1.1.0.
+> **Nota de estado**: este locale está completo — entry + 11 references traducidos del source EN v1.1.1.
 
 Invariants del locale: mismo conjunto de archivos, mismos números de sección, mismo conteo de filas de tablas y mismas referencias cruzadas (`xxx.md §N`); solo cambia el idioma del cuerpo. Los términos técnicos — nombres de API, marcadores del profiler, umbrales — permanecen en inglés en todos los locales. Si la entrada de un locale apunta a una versión anterior al `VERSION` vigente, su contenido puede ir retrasada respecto al source; anótalo en el reporte cuando importa.
 

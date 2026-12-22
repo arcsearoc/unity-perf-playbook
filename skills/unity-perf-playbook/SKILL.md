@@ -5,7 +5,7 @@ description: Engine-agnostic Unity performance optimization playbook — bottlen
 
 # Unity Performance Playbook
 
-> **Locale status**: this file is the English source (v1.1.0). Available locales: `locales/zh/`, `locales/ja/`, `locales/es/`, `locales/ko/`, `locales/pt-BR/` — each a full translation of v1.1.0 with its own `entry.md` + 11 references, marked with its source version. Locale entries note the source version; if one lags the current `VERSION`, its content may lag the source — note this in the report when it matters.
+> **Locale status**: this file is the English source (v1.1.1). Available locales: `locales/zh/`, `locales/ja/`, `locales/es/`, `locales/ko/`, `locales/pt-BR/` — each a full translation of v1.1.1 with its own `entry.md` + 11 references, marked with its source version. Locale entries note the source version; if one lags the current `VERSION`, its content may lag the source — note this in the report when it matters.
 
 ## Overview
 
